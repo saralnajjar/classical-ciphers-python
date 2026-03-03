@@ -1,4 +1,4 @@
-# Classical Ciphers -Python
+# Classical Ciphers - Python
 
 A command-line tool implementing three classical encryption ciphers in Python.
 
